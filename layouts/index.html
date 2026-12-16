@@ -1,0 +1,135 @@
+{{ define "main" }}
+{{ $d := index site.Data site.Language.Lang }}
+{{ $l := site.Params.links }}
+<header class="bp topo">
+{{ partial "desenho-topo.html" . }}
+<div class="contido topo-conteudo">
+{{ partial "nav.html" . }}
+<div id="inicio" class="intro">
+<div class="intro-linha">{{ $d.topo.linha }}</div>
+<h1>{{ site.Params.nome }}</h1>
+<p class="intro-apresentacao">{{ $d.topo.apresentacao }}</p>
+<p class="intro-bio">{{ $d.topo.bio }}</p>
+<div class="botoes">
+<a href="{{ $l.stochastica }}" class="botao cta">{{ $d.topo.botao_stochastica }} <span aria-hidden="true">↗</span></a>
+<a href="{{ $l.newsletter }}" class="botao cta2">{{ $d.topo.botao_newsletter }} <span aria-hidden="true">↗</span></a>
+</div>
+<div class="ids">
+{{ partial "links-perfil.html" . }}
+<a href="mailto:{{ site.Params.email }}" class="idlink">{{ site.Params.email }}</a>
+{{ partial "cv.html" (dict "estilo" "topo") }}
+</div>
+</div>
+<div class="carimbo-lugar">
+<div class="carimbo">
+<div><span>{{ i18n "carimbo_projeto" }}</span>{{ i18n "carimbo_projeto_valor" }}</div>
+<div><span>{{ i18n "carimbo_desenho" }}</span>T. Rossi</div>
+<div><span>{{ i18n "carimbo_folha" }}</span>01 / 01</div>
+<div><span>{{ i18n "carimbo_escala" }}</span>1 : 1</div>
+<div><span>{{ i18n "carimbo_rev" }}</span>{{ site.Params.revisao }}</div>
+<div><span>{{ i18n "carimbo_data" }}</span>12 / {{ site.Params.ano }}</div>
+</div>
+</div>
+</div>
+</header>
+
+<main id="conteudo" class="paper">
+<div class="corpo">
+
+<section id="pesquisa" class="secao">
+{{ partial "cota.html" (dict "num" "01" "nome" (i18n "pesquisa")) }}
+<h2>{{ $d.pesquisa.titulo }}</h2>
+<div class="duas-colunas">
+<p class="texto-longo">{{ $d.pesquisa.texto }}</p>
+<div class="lista-numerada">
+{{ range $i, $t := $d.pesquisa.linhas }}
+<div class="item-numerado"><span class="num">1.{{ add $i 1 }}</span><span class="txt">{{ $t }}</span></div>
+{{ end }}
+</div>
+</div>
+</section>
+
+<section id="publicacoes" class="secao">
+{{ partial "cota.html" (dict "num" "02" "nome" (i18n "publicacoes")) }}
+{{ $pubs := (where site.RegularPages "Section" "publicacoes").ByDate.Reverse }}
+<div class="cabeca-secao">
+<h2>{{ i18n "publicacoes" }}</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px">
+{{ with site.GetPage "/publicacoes" }}<a href="{{ .RelPermalink }}" class="link-mono">{{ i18n "ver_todas_site" }}</a>{{ end }}
+<a href="{{ $l.scholar }}" class="link-mono">{{ i18n "ver_todas_scholar" }}</a>
+</div>
+</div>
+<div class="grade">
+{{ range $i, $p := first 6 $pubs }}{{ partial "cartao-publicacao.html" (dict "p" $p "n" (add $i 1)) }}{{ end }}
+</div>
+{{ with $d.apresentacoes }}
+<div class="lista-linhas">
+<div class="lista-titulo">{{ i18n "apresentacoes_titulo" }}</div>
+{{ range . }}
+<div class="linha-item">
+<div class="quando">{{ .rotulo }}</div>
+<div class="oque"><div class="titulo">{{ .titulo }}</div>{{ with .local }}<div class="nota">{{ . }}</div>{{ end }}</div>
+</div>
+{{ end }}
+</div>
+{{ end }}
+</section>
+
+<div class="par">
+<section id="plataforma" class="secao">
+{{ partial "cota.html" (dict "num" "03" "nome" (i18n "plataforma")) }}
+<div class="bp card bloco bloco-escuro">
+<div class="rotulo-bloco">{{ $d.plataforma.rotulo }}</div>
+<h3>{{ $d.plataforma.titulo }}</h3>
+<p>{{ $d.plataforma.texto }}</p>
+<a href="{{ $l.stochastica }}" class="botao cta">{{ $d.plataforma.botao }} <span aria-hidden="true">↗</span></a>
+</div>
+</section>
+<section id="escrita" class="secao">
+{{ partial "cota.html" (dict "num" "04" "nome" (i18n "escrita")) }}
+<div class="card bloco bloco-claro">
+<div class="rotulo-bloco">{{ $d.escrita.rotulo }}</div>
+<h3>{{ $d.escrita.titulo }}</h3>
+<p>{{ $d.escrita.texto }}</p>
+<a href="{{ $l.newsletter }}" class="botao cta-verde">{{ $d.escrita.botao }} <span aria-hidden="true">↗</span></a>
+</div>
+</section>
+</div>
+
+<section id="ensino" class="secao">
+{{ partial "cota.html" (dict "num" "05" "nome" (i18n "ensino")) }}
+<h2>{{ i18n "ensino" }}</h2>
+<div class="grade">
+{{ range $d.ensino }}
+<div class="curso">
+<div class="rotulo-bloco">{{ .rotulo }}</div>
+<div class="curso-titulo"{{ if .traducao }} lang="pt"{{ end }}>{{ .titulo }}{{ with .traducao }}<span class="curso-traducao" lang="{{ site.Language.Lang }}">({{ . }})</span>{{ end }}</div>
+{{ with .descricao }}<div class="curso-desc">{{ . }}</div>{{ end }}
+</div>
+{{ end }}
+</div>
+</section>
+
+<section id="trajetoria" class="secao">
+{{ partial "cota.html" (dict "num" "06" "nome" (i18n "trajetoria")) }}
+<h2>{{ $d.trajetoria.titulo }}</h2>
+<div class="colunas-traj">
+<div class="coluna-traj">
+<div class="lista-titulo">{{ i18n "experiencia" }}</div>
+{{ range $d.trajetoria.experiencia }}
+<div class="traj-item"><div class="quando">{{ .periodo }}</div><div class="oque">{{ .cargo }}{{ with .descricao }}<div class="nota">{{ . }}</div>{{ end }}</div></div>
+{{ end }}
+</div>
+<div class="coluna-traj">
+<div class="lista-titulo">{{ i18n "formacao" }}</div>
+{{ range $d.trajetoria.formacao }}
+<div class="traj-item"><div class="quando">{{ .periodo }}</div><div class="oque">{{ .curso }}{{ with .descricao }}<div class="nota">{{ . }}</div>{{ end }}</div></div>
+{{ end }}
+</div>
+</div>
+{{ partial "cv.html" (dict "estilo" "secao") }}
+</section>
+
+</div>
+</main>
+{{ end }}

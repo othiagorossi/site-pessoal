@@ -1,0 +1,11 @@
+{{/* Botões PT / EN / ES. Levam à mesma página no outro idioma, ou à página inicial dele. */}}
+{{ $pagina := . }}
+<div class="idiomas" role="group" aria-label="{{ i18n "nav_idioma" }}">
+{{ range site.Languages }}
+  {{ $lang := .Lang }}
+  {{ $url := "" }}
+  {{ range $pagina.AllTranslations }}{{ if eq .Language.Lang $lang }}{{ $url = .RelPermalink }}{{ end }}{{ end }}
+  {{ if not $url }}{{ range site.Sites }}{{ if eq .Language.Lang $lang }}{{ $url = .Home.RelPermalink }}{{ end }}{{ end }}{{ end }}
+  <a class="idioma" href="{{ $url }}" hreflang="{{ $lang }}" lang="{{ $lang }}"{{ if eq $lang site.Language.Lang }} aria-current="true"{{ end }}>{{ .LanguageName }}</a>
+{{ end }}
+</div>

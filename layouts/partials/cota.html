@@ -1,0 +1,10 @@
+{{/* Linha de cota com o rótulo "TERRITÓRIO 0N · NOME". Recebe dict "num" e "nome". */}}
+<div class="cota" aria-hidden="true">
+<span class="traco"></span>
+<svg width="8" height="8" viewBox="0 0 8 8"><path d="M0 4 L8 0 L8 8 Z" fill="#1F4E79"></path></svg>
+<span class="linha"></span>
+<span class="rotulo">{{ i18n "territorio" }} {{ .num }} · {{ upper .nome }}</span>
+<span class="linha"></span>
+<svg width="8" height="8" viewBox="0 0 8 8"><path d="M8 4 L0 0 L0 8 Z" fill="#1F4E79"></path></svg>
+<span class="traco"></span>
+</div>

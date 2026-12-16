@@ -1,0 +1,12 @@
+{{ define "main" }}
+{{ partial "topo-interno.html" . }}
+<main id="conteudo" class="paper">
+<div class="corpo">
+<section class="secao">
+<a href="{{ with site.GetPage "/publicacoes" }}{{ .RelPermalink }}{{ end }}" class="voltar">{{ i18n "voltar_publicacoes" }}</a>
+<h1 class="titulo-pagina">{{ i18n "temas" }}</h1>
+<div class="etiquetas">{{ range .Data.Terms.ByCount }}<a class="etiqueta" href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }} ({{ .Count }})</a>{{ end }}</div>
+</section>
+</div>
+</main>
+{{ end }}

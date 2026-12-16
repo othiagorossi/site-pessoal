@@ -1,0 +1,62 @@
+# Configuração do site. Os textos ficam em data/ (um arquivo por idioma) e as
+# publicações em content/publicacoes/. Veja o LEIA-ME (README.md).
+
+# Endereço do site. Troque quando tiver o domínio, por exemplo
+# baseURL = "https://SEU-DOMINIO/". Na publicação pelo GitHub Actions o endereço
+# vem das configurações do GitHub Pages, então isto vale só para testes locais.
+baseURL = "http://localhost:1313/"
+title = "Thiago Rossi"
+
+defaultContentLanguage = "pt"
+defaultContentLanguageInSubdir = false   # português na raiz, inglês em /en/, espanhol em /es/
+enableRobotsTXT = true
+removePathAccents = true   # endereços sem acento (/tags/analise-de-sensibilidade/)
+disableKinds = ["RSS"]
+titleCaseStyle = "none"   # mantém os temas como foram escritos
+
+[taxonomies]
+  tag = "tags"
+
+[languages]
+  [languages.pt]
+    languageCode = "pt-BR"
+    languageName = "PT"
+    weight = 1
+    [languages.pt.params]
+      description = "Thiago Rossi: modelagem de sistemas complexos e políticas públicas."
+  [languages.en]
+    languageCode = "en"
+    languageName = "EN"
+    weight = 2
+    [languages.en.params]
+      description = "Thiago Rossi: complex systems modeling and public policy."
+  [languages.es]
+    languageCode = "es"
+    languageName = "ES"
+    weight = 3
+    [languages.es.params]
+      description = "Thiago Rossi: modelado de sistemas complejos y políticas públicas."
+
+[params]
+  nome = "Thiago Rossi"
+  email = "thiago.rossi@usp.br"
+  # Caminho do currículo em PDF. Coloque o arquivo em static/cv/ com este nome.
+  cv = "cv/thiago-rossi-cv.pdf"
+  # Mostra as marcas em vermelho tracejado do que ainda falta (CV, resumos).
+  # Mude para false antes de publicar, se quiser esconder todas.
+  mostrarPendencias = true
+  # Carimbo da prancha (canto do topo e rodapé).
+  revisao = "E"
+  ano = "2026"
+
+  [params.links]
+    stochastica = "https://stochastica.xyz.br"
+    newsletter = "https://longedoequilibrio.substack.com"
+    lattes = "https://lattes.cnpq.br/6363649024345292"
+    orcid = "https://orcid.org/0000-0002-8246-2393"
+    scholar = "https://scholar.google.com/citations?user=u6seyUYAAAAJ"
+    linkedin = "https://www.linkedin.com/in/thiago-rossi"
+    github = "https://github.com/othiagorossi"
+
+[markup.goldmark.renderer]
+  unsafe = false

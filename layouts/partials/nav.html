@@ -1,0 +1,10 @@
+{{ $base := "" }}{{ if not .IsHome }}{{ $base = site.Home.RelPermalink }}{{ end }}
+<nav class="nav" aria-label="{{ i18n "nav_secoes" }}">
+<a href="{{ site.Home.RelPermalink }}" class="navlink nav-nome">{{ upper site.Params.nome }}</a>
+<div class="nav-secoes">
+{{ range slice "pesquisa" "publicacoes" "plataforma" "escrita" "ensino" "trajetoria" }}
+<a href="{{ $base }}#{{ . }}" class="navlink">{{ i18n . }}</a>
+{{ end }}
+</div>
+{{ partial "idiomas.html" . }}
+</nav>

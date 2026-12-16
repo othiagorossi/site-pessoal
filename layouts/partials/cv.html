@@ -1,0 +1,11 @@
+{{/* Link para o CV em PDF. Enquanto o arquivo não estiver em static/, mostra a marca de pendência.
+     Recebe "estilo": "topo" ou "secao". */}}
+{{ $cv := site.Params.cv }}
+{{ $existe := fileExists (path.Join "static" $cv) }}
+{{ if eq .estilo "topo" }}
+  {{ if $existe }}<a href="{{ $cv | relURL }}" class="idlink">{{ i18n "cv_pdf" }}</a>
+  {{ else if site.Params.mostrarPendencias }}<span class="pendente">{{ i18n "cv_pdf" }} · {{ i18n "cv_pendente" }}</span>{{ end }}
+{{ else }}
+  {{ if $existe }}<div class="cv-linha"><a href="{{ $cv | relURL }}">{{ i18n "cv_completo" }}</a></div>
+  {{ else if site.Params.mostrarPendencias }}<div class="cv-linha"><span class="pendente">{{ i18n "cv_pendente" }}</span></div>{{ end }}
+{{ end }}

@@ -1,0 +1,25 @@
+{{ define "main" }}
+{{/* Lista de publicações, e também a página de cada tema (etiqueta). */}}
+{{ partial "topo-interno.html" . }}
+<main id="conteudo" class="paper">
+<div class="corpo">
+<section class="secao">
+{{ if eq .Kind "term" }}
+<a href="{{ with site.GetPage "/publicacoes" }}{{ .RelPermalink }}{{ end }}" class="voltar">{{ i18n "voltar_publicacoes" }}</a>
+<div class="lista-titulo">{{ upper (i18n "tema") }}</div>
+{{ else }}
+<a href="{{ site.Home.RelPermalink }}" class="voltar">{{ i18n "voltar_inicio" }}</a>
+{{ end }}
+<h1 class="titulo-pagina">{{ .Title }}</h1>
+{{ with .Description }}<p class="texto-longo" style="flex: none">{{ . }}</p>{{ end }}
+<div class="grade">
+{{ range $i, $p := .Pages.ByDate.Reverse }}{{ partial "cartao-publicacao.html" (dict "p" $p "n" (add $i 1)) }}{{ end }}
+</div>
+{{ if ne .Kind "term" }}{{ with site.Taxonomies.tags }}
+<div class="lista-titulo" style="padding-top: 24px">{{ upper (i18n "temas") }}</div>
+<div class="etiquetas">{{ range .ByCount }}<a class="etiqueta" href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }} ({{ .Count }})</a>{{ end }}</div>
+{{ end }}{{ end }}
+</section>
+</div>
+</main>
+{{ end }}

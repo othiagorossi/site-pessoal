@@ -1,0 +1,95 @@
+# Textos da página inicial em português, na ordem em que aparecem.
+# Edite só o que está entre aspas. Para os outros idiomas, veja en.yaml e es.yaml.
+# Publicações ficam em content/publicacoes/ (uma pasta por publicação).
+
+topo:
+  linha: "PRANCHA 01 · 23°33′S 46°38′O · SISTEMAS COMPLEXOS E POLÍTICAS PÚBLICAS"
+  apresentacao: "Doutorando em Gestão de Políticas Públicas na EACH-USP. Uso modelos baseados em agentes para testar, antes da implementação, como escolhas de governança se comportam sob estresse climático e econômico."
+  bio: "Trabalho com segurança alimentar, recursos hídricos, adaptação climática e agricultura urbana e periurbana, além de monitoramento e avaliação de programas. Venho da agronomia e da economia, sou pesquisador do INCT Combate à Fome e fundador de A Natureza das Coisas."
+  botao_stochastica: "stochastica · simulações interativas"
+  botao_newsletter: "Longe do Equilíbrio · newsletter"
+
+pesquisa:
+  titulo: "Como cidades, terra e políticas se adaptam umas às outras"
+  texto: "No mestrado, modelei políticas de agricultura urbana e resiliência em São Paulo, integrando dinâmicas de comportamento e trajetórias do mercado imobiliário. No doutorado, com orientação da Profa. Dra. Flávia Mori Sarti, sigo na interface entre clima, alimento e governança, com simulações que ajudam a desenhar e avaliar políticas antes de colocá-las em prática."
+  linhas:
+    - "Agricultura urbana e periurbana, pressão fundiária e gentrificação verde"
+    - "Segurança alimentar, sindemia global e nexo água–energia–alimento"
+    - "Modelos baseados em agentes para análise ex ante de políticas"
+    - "Monitoramento, avaliação e aprendizagem de programas e projetos"
+
+# Apresentações e capítulos aparecem abaixo dos cartões de publicação.
+apresentacoes:
+  - rotulo: "2027 · APRESENTAÇÃO ORAL"
+    titulo: "Governance as climate adaptation in a peri-urban water–energy–food nexus in Brazil"
+    local: "6th Global Food Security Conference, Wageningen, Países Baixos · 19 a 22 de abril de 2027"
+  - rotulo: "2026 · APRESENTAÇÃO"
+    titulo: "Quando a similaridade não basta: abstenção em RAG agrícola e o caso para uma camada simbólica"
+    local: "II Seminário Internacional semIA, Universidade de São Paulo · 5 de novembro de 2026"
+  - rotulo: "2025 · CAPÍTULO DE LIVRO"
+    titulo: "Blockchain e Sustentabilidade (com G. D. Leite)"
+    local: "Em Blockchain e Tecnologia: a nova economia e o futuro da sociedade. Brasport."
+
+plataforma:
+  rotulo: "STOCHASTICA.XYZ.BR"
+  titulo: "stochastica"
+  texto: "Simulações interativas de sistemas complexos, direto no navegador: segregação de Schelling, epidemias SIR, limiares de Granovetter, recursos comuns e fogo no Cerrado. Turmas dos cursos têm uma área de membros."
+  botao: "Abrir a plataforma"
+
+escrita:
+  rotulo: "NEWSLETTER · SUBSTACK"
+  titulo: "Longe do Equilíbrio"
+  texto: "Pensamento sistêmico e complexidade para quem não é especialista: por que sistemas reagem do jeito que reagem, e o que isso muda nas decisões do dia a dia."
+  botao: "Assinar a newsletter"
+
+ensino:
+  - rotulo: "CURSO DE EXTENSÃO · EACH-USP · JUL/2026"
+    titulo: "Sistemas Complexos e Modelagem para Artes, Ciências e Humanidades: uma introdução com NetLogo"
+    traducao: ""
+    descricao: "Curso de 40 horas."
+  - rotulo: "AULA CONVIDADA · OUT/2026"
+    titulo: "Modelagem baseada em agentes para as ciências sociais e para o desenho e a avaliação de políticas públicas"
+    traducao: ""
+    descricao: "Disciplina Metodologias Avançadas de Pesquisa."
+  - rotulo: "CURSO DE VERÃO · FSP-USP · FEV/2027"
+    titulo: "Introdução à Modelagem Baseada em Agentes em Saúde Pública e Políticas Públicas"
+    traducao: ""
+    descricao: "1 a 5 de fevereiro de 2027, das 8h30 às 12h30. Curso de 20 horas."
+
+trajetoria:
+  titulo: "Experiência e formação"
+  experiencia:
+    - periodo: "fev/2024 – atual"
+      cargo: "Pesquisador · INCT Combate à Fome"
+      descricao: "Sistemas complexos aplicados à sindemia global e a estratégias contra a fome."
+    - periodo: "jul/2023 – atual"
+      cargo: "Fundador e Presidente (Lead Scientist) · A Natureza das Coisas"
+      descricao: "Associação e instituto de P&D em soluções baseadas na natureza."
+    - periodo: "ago/2024 – atual"
+      cargo: "Head de Blockchain e Engenharia de Tokens · Ecossis Soluções Ambientais"
+      descricao: ""
+    - periodo: "abr/2025 – fev/2026"
+      cargo: "Consultor, analista de dados · Scio Network"
+      descricao: "Avaliação final do projeto Fair for All, da Oxfam Brasil."
+    - periodo: "fev/2024 – fev/2026"
+      cargo: "CEO · Osêva"
+      descricao: "Consultoria de análise de dados."
+    - periodo: "jun/2022 – out/2023"
+      cargo: "Supervisor de Monitoramento, Avaliação e Aprendizagem · Hanns R. Neumann Stiftung Brasil"
+      descricao: ""
+  formacao:
+    - periodo: "2026 – 2029"
+      curso: "Doutorado em Gestão de Políticas Públicas · EACH-USP"
+      descricao: "Orientadora: Profa. Dra. Flávia Mori Sarti. Defesa prevista para 2029."
+    - periodo: "2023 – 2026"
+      curso: "Mestrado em Modelagem de Sistemas Complexos · EACH-USP"
+      descricao: "Agricultura urbana, resiliência e mercado imobiliário em São Paulo."
+    - periodo: "2021 – 2023"
+      curso: "MBA em Inteligência Artificial e Big Data · ICMC-USP"
+      descricao: ""
+    - periodo: "2019 – 2024"
+      curso: "Bacharelado em Ciências Econômicas · Universidade de Franca"
+      descricao: ""
+    - periodo: "2014 – 2022"
+      curso: "Bacharelado em Agronomia · UFLA"
+      descricao: ""

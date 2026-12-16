@@ -1,0 +1,11 @@
+{{/* Fundo do topo: curvas de nível, marcas de mira e o passeio aleatório (animado por static/js/passeio.js). */}}
+<svg class="topo-desenho" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+{{ partial "curvas-de-nivel.html" . }}
+<g fill="none" stroke="#9FB9D3" stroke-width="1" opacity="0.5">
+<path d="M1180 120 L1180 96 M1168 108 L1192 108"></path>
+<path d="M420 560 L420 536 M408 548 L432 548"></path>
+</g>
+<path id="passeio-trilha" d="M1040 300 L1041 300" fill="none" stroke="#ECE8DC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"></path>
+<circle id="passeio-ponta" cx="1040" cy="300" r="4" fill="#9FD3A8"></circle>
+<circle id="passeio-halo" cx="1040" cy="300" r="10" fill="none" stroke="#9FD3A8" stroke-width="1" opacity="0.6"></circle>
+</svg>

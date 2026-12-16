@@ -1,0 +1,9 @@
+{{/* Cartão de uma publicação. Recebe dict "p" (a página) e "n" (número da figura). */}}
+{{ $p := .p }}
+<article class="card pub">
+<div class="pub-meta"><span>{{ $p.Date.Year }} · {{ i18n (printf "tipo_%s" ($p.Params.tipo | default "artigo")) }}{{ with $p.Params.periodico }} · {{ upper . }}{{ end }}</span><span>{{ i18n "fig" }} 2.{{ .n }}</span></div>
+<h3><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h3>
+<p class="pub-ref">{{ $p.Params.autores }}{{ with $p.Params.referencia }} · {{ . }}{{ end }}</p>
+{{ with $p.GetTerms "tags" }}<div class="etiquetas">{{ range . }}<a class="etiqueta" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</div>{{ end }}
+<div class="pub-links">{{ with $p.Params.link }}<a href="{{ . }}">{{ i18n "ler_no_periodico" }}</a>{{ end }}</div>
+</article>

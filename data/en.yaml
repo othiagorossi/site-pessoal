@@ -1,0 +1,93 @@
+# Homepage texts in English, in the order they appear on the page.
+# Edit only what is inside the quotes. Keep the same structure as pt.yaml.
+
+topo:
+  linha: "SHEET 01 · 23°33′S 46°38′W · COMPLEX SYSTEMS AND PUBLIC POLICY"
+  apresentacao: "PhD candidate in Public Policy Management at EACH-USP, University of São Paulo. I use agent-based models to test, before implementation, how governance choices behave under climate and economic stress."
+  bio: "I work on food security, water resources, climate adaptation and urban and peri-urban agriculture, as well as program monitoring and evaluation. My background is in agronomy and economics. I am a researcher at INCT Combate à Fome and the founder of A Natureza das Coisas."
+  botao_stochastica: "stochastica · interactive simulations"
+  botao_newsletter: "Longe do Equilíbrio · newsletter in Portuguese"
+
+pesquisa:
+  titulo: "How cities, land and policies adapt to one another"
+  texto: "In my master's, I modeled urban agriculture and resilience policies in São Paulo, combining behavioral dynamics with real-estate market trajectories. In my PhD, supervised by Prof. Flávia Mori Sarti, I keep working where climate, food and governance meet, with simulations that help design and evaluate policies before they are put into practice."
+  linhas:
+    - "Urban and peri-urban agriculture, land pressure and green gentrification"
+    - "Food security, the global syndemic and the water–energy–food nexus"
+    - "Agent-based models for ex ante policy analysis"
+    - "Monitoring, evaluation and learning for programs and projects"
+
+apresentacoes:
+  - rotulo: "2027 · ORAL PRESENTATION"
+    titulo: "Governance as climate adaptation in a peri-urban water–energy–food nexus in Brazil"
+    local: "6th Global Food Security Conference, Wageningen, the Netherlands · April 19–22, 2027"
+  - rotulo: "2026 · PRESENTATION"
+    titulo: "Quando a similaridade não basta: abstenção em RAG agrícola e o caso para uma camada simbólica"
+    local: "II Seminário Internacional semIA, University of São Paulo · November 5, 2026"
+  - rotulo: "2025 · BOOK CHAPTER"
+    titulo: "Blockchain e Sustentabilidade (with G. D. Leite)"
+    local: "In Blockchain e Tecnologia: a nova economia e o futuro da sociedade. Brasport."
+
+plataforma:
+  rotulo: "STOCHASTICA.XYZ.BR"
+  titulo: "stochastica"
+  texto: "Interactive complex-systems simulations, right in the browser: Schelling segregation, SIR epidemics, Granovetter thresholds, common-pool resources and fire in the Cerrado. Course cohorts get a members' area."
+  botao: "Open the platform"
+
+escrita:
+  rotulo: "NEWSLETTER · SUBSTACK · IN PORTUGUESE"
+  titulo: "Longe do Equilíbrio"
+  texto: "Systems thinking and complexity for non-specialists: why systems respond the way they do, and what that changes in everyday decisions."
+  botao: "Subscribe to the newsletter"
+
+ensino:
+  - rotulo: "EXTENSION COURSE · EACH-USP · JUL 2026"
+    titulo: "Sistemas Complexos e Modelagem para Artes, Ciências e Humanidades: uma introdução com NetLogo"
+    traducao: "Complex Systems and Modeling for the Arts, Sciences and Humanities: an introduction with NetLogo"
+    descricao: "40-hour course."
+  - rotulo: "GUEST LECTURE · OCT 2026"
+    titulo: "Agent-based modeling for the social sciences and for public policy design and evaluation"
+    traducao: ""
+    descricao: "Graduate course Metodologias Avançadas de Pesquisa (Advanced Research Methods)."
+  - rotulo: "SUMMER COURSE · FSP-USP · FEB 2027"
+    titulo: "Introdução à Modelagem Baseada em Agentes em Saúde Pública e Políticas Públicas"
+    traducao: "Introduction to Agent-Based Modeling in Public Health and Public Policy"
+    descricao: "February 1–5, 2027, 8:30 a.m. to 12:30 p.m. 20-hour course."
+
+trajetoria:
+  titulo: "Experience and education"
+  experiencia:
+    - periodo: "Feb 2024 – present"
+      cargo: "Researcher · INCT Combate à Fome"
+      descricao: "Complex systems applied to the global syndemic and to strategies against hunger."
+    - periodo: "Jul 2023 – present"
+      cargo: "Founder and President (Lead Scientist) · A Natureza das Coisas"
+      descricao: "Nonprofit association and R&D institute for nature-based solutions."
+    - periodo: "Aug 2024 – present"
+      cargo: "Head of Blockchain and Token Engineering · Ecossis Soluções Ambientais"
+      descricao: ""
+    - periodo: "Apr 2025 – Feb 2026"
+      cargo: "Consultant, data analyst · Scio Network"
+      descricao: "Final evaluation of Oxfam Brasil's Fair for All project."
+    - periodo: "Feb 2024 – Feb 2026"
+      cargo: "CEO · Osêva"
+      descricao: "Data analytics consultancy."
+    - periodo: "Jun 2022 – Oct 2023"
+      cargo: "Monitoring, Evaluation and Learning Supervisor · Hanns R. Neumann Stiftung Brasil"
+      descricao: ""
+  formacao:
+    - periodo: "2026 – 2029"
+      curso: "PhD in Public Policy Management · EACH-USP"
+      descricao: "Supervisor: Prof. Flávia Mori Sarti. Expected defense: 2029."
+    - periodo: "2023 – 2026"
+      curso: "MSc in Complex Systems Modeling · EACH-USP"
+      descricao: "Urban agriculture, resilience and the real-estate market in São Paulo."
+    - periodo: "2021 – 2023"
+      curso: "MBA in Artificial Intelligence and Big Data · ICMC-USP"
+      descricao: ""
+    - periodo: "2019 – 2024"
+      curso: "BSc in Economics · Universidade de Franca"
+      descricao: ""
+    - periodo: "2014 – 2022"
+      curso: "BSc in Agronomy · Federal University of Lavras (UFLA)"
+      descricao: ""

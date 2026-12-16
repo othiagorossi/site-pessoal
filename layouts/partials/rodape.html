@@ -1,0 +1,16 @@
+<footer class="bp rodape">
+<div class="contido rodape-conteudo">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div class="rodape-nome">{{ upper site.Params.nome }}</div>
+<div class="rodape-local">{{ i18n "rodape_local" }}</div>
+<a href="mailto:{{ site.Params.email }}" class="idlink mono" style="align-self: flex-start; font-size: 13px; padding: 6px 0">{{ site.Params.email }}</a>
+</div>
+<div class="rodape-links">
+<a href="{{ site.Params.links.stochastica }}" class="idlink">stochastica</a>
+<a href="{{ site.Params.links.newsletter }}" class="idlink">Longe do Equilíbrio</a>
+{{ partial "links-perfil.html" . }}
+</div>
+<div class="rodape-folha">{{ i18n "rodape_folha" }} · {{ i18n "carimbo_rev" }} {{ site.Params.revisao }} · © {{ site.Params.ano }}</div>
+</div>
+</footer>
+<script src="{{ "js/passeio.js" | relURL }}" defer></script>
