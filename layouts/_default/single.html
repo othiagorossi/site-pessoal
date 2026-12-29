@@ -8,7 +8,7 @@
 <h1 class="titulo-pagina" lang="{{ .Params.idioma_original | default "en" }}">{{ .Title }}</h1>
 <p class="pub-ref" style="font-size: 17px">{{ .Params.autores }}{{ with .Params.referencia }} · {{ . }}{{ end }}</p>
 {{ with .GetTerms "tags" }}<div class="etiquetas">{{ range . }}<a class="etiqueta" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</div>{{ end }}
-{{ with .Params.link }}<div class="pub-links" style="margin-top: 0"><a href="{{ . }}">{{ i18n "ler_no_periodico" }}</a></div>{{ end }}
+{{ with .Params.link }}<div class="pub-links" style="margin-top: 0"><a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ i18n "ler_no_periodico" }}</a></div>{{ end }}
 <div class="lista-titulo" style="padding-top: 16px">{{ upper (i18n "resumo") }}</div>
 {{ if .Content }}<div class="corpo-texto">{{ .Content }}</div>
 {{ else if site.Params.mostrarPendencias }}<div><span class="pendente">{{ i18n "resumo_pendente" }}</span></div>{{ end }}
