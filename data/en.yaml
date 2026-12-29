@@ -3,14 +3,14 @@
 
 topo:
   linha: "SHEET 01 · 23°33′S 46°38′W · COMPLEX SYSTEMS AND PUBLIC POLICY"
-  apresentacao: "PhD candidate in Public Policy Management at EACH-USP, University of São Paulo. I use agent-based models to test, before implementation, how governance choices behave under climate and economic stress."
-  bio: "I work on food security, water resources, climate adaptation and urban and peri-urban agriculture, as well as program monitoring and evaluation. My background is in agronomy and economics. I am a researcher at INCT Combate à Fome and the founder of A Natureza das Coisas."
+  apresentacao: "PhD candidate in Public Policy Management at EACH-USP, University of São Paulo, working on modeling at the intersection of complexity, food systems, and how governance choices behave under climate and economic stress."
+  bio: "Agronomist and economist, with a master's in complex systems modeling from the University of São Paulo. I use computer simulations, data analysis and artificial intelligence to study how food systems work and how public policy can change them. I also monitor and evaluate policies, programs and nonprofit projects, turning data, often public, into evidence for decision-making."
   botao_stochastica: "stochastica · interactive simulations"
   botao_newsletter: "Longe do Equilíbrio · newsletter in Portuguese"
 
 pesquisa:
   titulo: "How cities, land and policies adapt to one another"
-  texto: "In my master's, I modeled urban agriculture and resilience policies in São Paulo, combining behavioral dynamics with real-estate market trajectories. In my PhD, supervised by Prof. Flávia Mori Sarti, I keep working where climate, food and governance meet, with simulations that help design and evaluate policies before they are put into practice."
+  texto: "In my master's, I developed policy models for urban agriculture and resilience in São Paulo, blending behavioral dynamics with real-estate market trajectories. In my doctoral thesis, supervised by Prof. Flávia Mori Sarti, I keep working where climate, food and governance meet, running simulations that help design and evaluate policies both before and after they are implemented."
   linhas:
     - "Urban and peri-urban agriculture, land pressure and green gentrification"
     - "Food security, the global syndemic and the water–energy–food nexus"
@@ -31,13 +31,13 @@ apresentacoes:
 plataforma:
   rotulo: "STOCHASTICA.XYZ.BR"
   titulo: "stochastica"
-  texto: "Interactive complex-systems simulations, right in the browser: Schelling segregation, SIR epidemics, Granovetter thresholds, common-pool resources and fire in the Cerrado. Course cohorts get a members' area."
+  texto: "Interactive complex-systems simulations in your browser: social segregation, epidemics, economics and shared resources, among others. Students in the winter and summer courses get a members' area."
   botao: "Open the platform"
 
 escrita:
   rotulo: "NEWSLETTER · SUBSTACK · IN PORTUGUESE"
   titulo: "Longe do Equilíbrio"
-  texto: "Systems thinking and complexity for non-specialists: why systems respond the way they do, and what that changes in everyday decisions."
+  texto: "Systems thinking and complexity for a general audience: what systems are, how they act and react, and how that shapes everyday decisions."
   botao: "Subscribe to the newsletter"
 
 ensino:

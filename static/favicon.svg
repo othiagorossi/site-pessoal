@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Ícone do site: prancheta azul com curvas de nível e um passeio aleatório. -->
+  <rect width="32" height="32" rx="6" fill="#0E2A47"/>
+  <g fill="none" stroke="#D6E2EE" stroke-width="1.6" stroke-linecap="round">
+    <path d="M5 25C8 18 13 21 16 16C19 11 23 10 27 12"/>
+    <path d="M7 30C11 24 16 26 20 22C24 18 27 17 30 18" opacity=".55"/>
+  </g>
+  <polyline points="6,13 9,9 12,12 15,7" fill="none" stroke="#9FD3A8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="15" cy="7" r="1.9" fill="#9FD3A8"/>
+</svg>

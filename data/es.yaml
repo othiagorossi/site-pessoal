@@ -3,14 +3,14 @@
 
 topo:
   linha: "LÁMINA 01 · 23°33′S 46°38′O · SISTEMAS COMPLEJOS Y POLÍTICAS PÚBLICAS"
-  apresentacao: "Doctorando en Gestión de Políticas Públicas en la EACH-USP, Universidad de São Paulo. Uso modelos basados en agentes para probar, antes de su implementación, cómo se comportan las decisiones de gobernanza bajo estrés climático y económico."
-  bio: "Trabajo en seguridad alimentaria, recursos hídricos, adaptación climática y agricultura urbana y periurbana, además de monitoreo y evaluación de programas. Vengo de la agronomía y la economía. Soy investigador del INCT Combate à Fome y fundador de A Natureza das Coisas."
+  apresentacao: "Doctorando en Gestión de Políticas Públicas en la EACH-USP, Universidad de São Paulo, trabajando con modelado en la intersección entre complejidad, sistemas alimentarios y cómo se comportan las decisiones de gobernanza bajo estrés climático y económico."
+  bio: "Agrónomo y economista, magíster en modelado de sistemas complejos por la Universidad de São Paulo. Utilizo simulaciones computacionales, análisis de datos e inteligencia artificial para investigar el funcionamiento de los sistemas alimentarios y cómo las políticas públicas pueden modificarlos. También realizo el monitoreo y la evaluación de políticas, programas y proyectos del tercer sector, convirtiendo datos, muchas veces públicos, en evidencia para la toma de decisiones."
   botao_stochastica: "stochastica · simulaciones interactivas"
   botao_newsletter: "Longe do Equilíbrio · newsletter en portugués"
 
 pesquisa:
   titulo: "Cómo ciudades, tierra y políticas se adaptan unas a otras"
-  texto: "En la maestría modelé políticas de agricultura urbana y resiliencia en São Paulo, integrando dinámicas de comportamiento y trayectorias del mercado inmobiliario. En el doctorado, bajo la dirección de la Profa. Dra. Flávia Mori Sarti, sigo en la interfaz entre clima, alimentos y gobernanza, con simulaciones que ayudan a diseñar y evaluar políticas antes de ponerlas en práctica."
+  texto: "En la maestría desarrollé modelos de políticas para la agricultura urbana y la resiliencia en São Paulo, combinando dinámicas de comportamiento con trayectorias del mercado inmobiliario. En la tesis doctoral, bajo la dirección de la Profa. Dra. Flávia Mori Sarti, sigo en la interfaz entre clima, alimentos y gobernanza, realizando simulaciones que ayudan a elaborar y evaluar políticas antes y después de su implementación."
   linhas:
     - "Agricultura urbana y periurbana, presión sobre la tierra y gentrificación verde"
     - "Seguridad alimentaria, sindemia global y nexo agua–energía–alimentos"
@@ -31,13 +31,13 @@ apresentacoes:
 plataforma:
   rotulo: "STOCHASTICA.XYZ.BR"
   titulo: "stochastica"
-  texto: "Simulaciones interactivas de sistemas complejos, directamente en el navegador: segregación de Schelling, epidemias SIR, umbrales de Granovetter, recursos comunes y fuego en el Cerrado. Los grupos de los cursos tienen un área de miembros."
+  texto: "Simulaciones interactivas de sistemas complejos en su navegador: segregación social, epidemias, economía y recursos compartidos, entre otras. Los grupos de los cursos de invierno y verano tienen un área de miembros."
   botao: "Abrir la plataforma"
 
 escrita:
   rotulo: "NEWSLETTER · SUBSTACK · EN PORTUGUÉS"
   titulo: "Longe do Equilíbrio"
-  texto: "Pensamiento sistémico y complejidad para no especialistas: por qué los sistemas reaccionan como reaccionan y qué cambia eso en las decisiones del día a día."
+  texto: "Pensamiento sistémico y complejidad para el público general: qué son los sistemas, cómo actúan y reaccionan y cómo eso influye en las decisiones cotidianas."
   botao: "Suscribirse a la newsletter"
 
 ensino:

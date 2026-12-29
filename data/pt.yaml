@@ -4,14 +4,14 @@
 
 topo:
   linha: "PRANCHA 01 · 23°33′S 46°38′O · SISTEMAS COMPLEXOS E POLÍTICAS PÚBLICAS"
-  apresentacao: "Doutorando em Gestão de Políticas Públicas na EACH-USP. Uso modelos baseados em agentes para testar, antes da implementação, como escolhas de governança se comportam sob estresse climático e econômico."
-  bio: "Trabalho com segurança alimentar, recursos hídricos, adaptação climática e agricultura urbana e periurbana, além de monitoramento e avaliação de programas. Venho da agronomia e da economia, sou pesquisador do INCT Combate à Fome e fundador de A Natureza das Coisas."
+  apresentacao: "Doutorando em Gestão de Políticas Públicas na EACH-USP, trabalhando com modelagem na interseção entre complexidade, sistemas alimentares, e como escolhas de governança se comportam sob estresse climático e econômico."
+  bio: "Agrônomo e economista, mestre em modelagem de sistemas complexos pela Universidade de São Paulo. Utilizo simulações computacionais, análise de dados e inteligência artificial para investigar o funcionamento dos sistemas alimentares e como as políticas públicas podem alterá-los. Também realizo o monitoramento e a avaliação de políticas, programas e projetos do terceiro setor, convertendo dados, muitas vezes públicos, em evidências para tomada de decisões."
   botao_stochastica: "stochastica · simulações interativas"
   botao_newsletter: "Longe do Equilíbrio · newsletter"
 
 pesquisa:
   titulo: "Como cidades, terra e políticas se adaptam umas às outras"
-  texto: "No mestrado, modelei políticas de agricultura urbana e resiliência em São Paulo, integrando dinâmicas de comportamento e trajetórias do mercado imobiliário. No doutorado, com orientação da Profa. Dra. Flávia Mori Sarti, sigo na interface entre clima, alimento e governança, com simulações que ajudam a desenhar e avaliar políticas antes de colocá-las em prática."
+  texto: "No mestrado, desenvolvi modelos de políticas para agricultura urbana e resiliência em São Paulo, mesclando dinâmicas comportamentais com trajetórias do mercado imobiliário. Na tese de doutorado, sob a orientação da Profa. Dra. Flávia Mori Sarti, sigo na interface entre clima, alimento e governança, realizando simulações que ajudam a elaborar e avaliar políticas antes e depois de serem implementadas."
   linhas:
     - "Agricultura urbana e periurbana, pressão fundiária e gentrificação verde"
     - "Segurança alimentar, sindemia global e nexo água–energia–alimento"
@@ -33,13 +33,13 @@ apresentacoes:
 plataforma:
   rotulo: "STOCHASTICA.XYZ.BR"
   titulo: "stochastica"
-  texto: "Simulações interativas de sistemas complexos, direto no navegador: segregação de Schelling, epidemias SIR, limiares de Granovetter, recursos comuns e fogo no Cerrado. Turmas dos cursos têm uma área de membros."
+  texto: "Simulações interativas de sistemas complexos, no seu navegador: segregação social, epidemias, economia e recursos compartilhados, entre outras. As turmas dos cursos de inverno e verão possuem uma área de membros."
   botao: "Abrir a plataforma"
 
 escrita:
   rotulo: "NEWSLETTER · SUBSTACK"
   titulo: "Longe do Equilíbrio"
-  texto: "Pensamento sistêmico e complexidade para quem não é especialista: por que sistemas reagem do jeito que reagem, e o que isso muda nas decisões do dia a dia."
+  texto: "Pensamento sistêmico e complexidade para leigos: o que são sistemas, como eles agem e reagem e como isso impacta as decisões cotidianas."
   botao: "Assinar a newsletter"
 
 ensino:
