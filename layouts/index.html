@@ -11,8 +11,8 @@
 <p class="intro-apresentacao">{{ $d.topo.apresentacao }}</p>
 <p class="intro-bio">{{ $d.topo.bio }}</p>
 <div class="botoes">
-<a href="{{ $l.stochastica }}" class="botao cta">{{ $d.topo.botao_stochastica }} <span aria-hidden="true">↗</span></a>
-<a href="{{ $l.newsletter }}" class="botao cta2">{{ $d.topo.botao_newsletter }} <span aria-hidden="true">↗</span></a>
+<a href="{{ $l.stochastica }}" class="botao cta" target="_blank" rel="noopener noreferrer">{{ $d.topo.botao_stochastica }} <span aria-hidden="true">↗</span></a>
+<a href="{{ $l.newsletter }}" class="botao cta2" target="_blank" rel="noopener noreferrer">{{ $d.topo.botao_newsletter }} <span aria-hidden="true">↗</span></a>
 </div>
 <div class="ids">
 {{ partial "links-perfil.html" . }}
@@ -56,7 +56,7 @@
 <h2>{{ i18n "publicacoes" }}</h2>
 <div style="display: flex; flex-wrap: wrap; gap: 8px 24px">
 {{ with site.GetPage "/publicacoes" }}<a href="{{ .RelPermalink }}" class="link-mono">{{ i18n "ver_todas_site" }}</a>{{ end }}
-<a href="{{ $l.scholar }}" class="link-mono">{{ i18n "ver_todas_scholar" }}</a>
+<a href="{{ $l.scholar }}" target="_blank" rel="noopener noreferrer" class="link-mono">{{ i18n "ver_todas_scholar" }}</a>
 </div>
 </div>
 <div class="grade">
@@ -82,7 +82,7 @@
 <div class="rotulo-bloco">{{ $d.plataforma.rotulo }}</div>
 <h3>{{ $d.plataforma.titulo }}</h3>
 <p>{{ $d.plataforma.texto }}</p>
-<a href="{{ $l.stochastica }}" class="botao cta">{{ $d.plataforma.botao }} <span aria-hidden="true">↗</span></a>
+<a href="{{ $l.stochastica }}" class="botao cta" target="_blank" rel="noopener noreferrer">{{ $d.plataforma.botao }} <span aria-hidden="true">↗</span></a>
 </div>
 </section>
 <section id="escrita" class="secao">
@@ -91,7 +91,7 @@
 <div class="rotulo-bloco">{{ $d.escrita.rotulo }}</div>
 <h3>{{ $d.escrita.titulo }}</h3>
 <p>{{ $d.escrita.texto }}</p>
-<a href="{{ $l.newsletter }}" class="botao cta-verde">{{ $d.escrita.botao }} <span aria-hidden="true">↗</span></a>
+<a href="{{ $l.newsletter }}" class="botao cta-verde" target="_blank" rel="noopener noreferrer">{{ $d.escrita.botao }} <span aria-hidden="true">↗</span></a>
 </div>
 </section>
 </div>

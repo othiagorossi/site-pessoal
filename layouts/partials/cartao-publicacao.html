@@ -5,5 +5,5 @@
 <h3><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h3>
 <p class="pub-ref">{{ $p.Params.autores }}{{ with $p.Params.referencia }} · {{ . }}{{ end }}</p>
 {{ with $p.GetTerms "tags" }}<div class="etiquetas">{{ range . }}<a class="etiqueta" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</div>{{ end }}
-<div class="pub-links">{{ with $p.Params.link }}<a href="{{ . }}">{{ i18n "ler_no_periodico" }}</a>{{ end }}</div>
+<div class="pub-links">{{ with $p.Params.link }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ i18n "ler_no_periodico" }}</a>{{ end }}</div>
 </article>

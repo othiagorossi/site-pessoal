@@ -3,9 +3,9 @@
 {{ $cv := site.Params.cv }}
 {{ $existe := fileExists (path.Join "static" $cv) }}
 {{ if eq .estilo "topo" }}
-  {{ if $existe }}<a href="{{ $cv | relURL }}" class="idlink">{{ i18n "cv_pdf" }}</a>
+  {{ if $existe }}<a href="{{ $cv | relURL }}" class="idlink" target="_blank" rel="noopener noreferrer">{{ i18n "cv_pdf" }}</a>
   {{ else if site.Params.mostrarPendencias }}<span class="pendente">{{ i18n "cv_pdf" }} · {{ i18n "cv_pendente" }}</span>{{ end }}
 {{ else }}
-  {{ if $existe }}<div class="cv-linha"><a href="{{ $cv | relURL }}">{{ i18n "cv_completo" }}</a></div>
+  {{ if $existe }}<div class="cv-linha"><a href="{{ $cv | relURL }}" target="_blank" rel="noopener noreferrer">{{ i18n "cv_completo" }}</a></div>
   {{ else if site.Params.mostrarPendencias }}<div class="cv-linha"><span class="pendente">{{ i18n "cv_pendente" }}</span></div>{{ end }}
 {{ end }}
