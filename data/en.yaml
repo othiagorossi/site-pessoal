@@ -33,7 +33,6 @@ plataforma:
   titulo: "stochastica"
   texto: "Interactive complex-systems simulations in your browser: social segregation, epidemics, economics and shared resources, among others. Students in the winter and summer courses get a members' area."
   botao: "Open the platform"
-  model_link: "Real-time dengue model (São Paulo and Lavras) →"
 
 escrita:
   rotulo: "NEWSLETTER · SUBSTACK · IN PORTUGUESE"
