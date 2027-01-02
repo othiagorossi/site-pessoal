@@ -35,7 +35,6 @@ plataforma:
   titulo: "stochastica"
   texto: "Simulações interativas de sistemas complexos, no seu navegador: segregação social, epidemias, economia e recursos compartilhados, entre outras. As turmas dos cursos de inverno e verão possuem uma área de membros."
   botao: "Abrir a plataforma"
-  model_link: "Modelo de dengue em tempo real (São Paulo e Lavras) →"
 
 escrita:
   rotulo: "NEWSLETTER · SUBSTACK"

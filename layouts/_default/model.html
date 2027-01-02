@@ -1,12 +1,13 @@
 {{ define "main" }}
 {{/* Page for a NetLogo model that runs inside the page through NetLogo Web.
-     Front matter: netlogo (URL of the .nlogox file), repository, doi, notice, updated. */}}
+     Front matter: netlogo (URL of the .nlogox file), repository, doi, notice, updated,
+     label (optional; replaces the default "real-time model" label). */}}
 {{ partial "topo-interno.html" . }}
 <main id="conteudo" class="paper">
 <div class="corpo pagina">
 <article class="secao">
 <a href="{{ site.Home.RelPermalink }}" class="voltar">{{ i18n "voltar_inicio" }}</a>
-<div class="pub-meta"><span>{{ upper (i18n "model_label") }}{{ with .Params.updated }} · {{ upper . }}{{ end }}</span></div>
+<div class="pub-meta"><span>{{ upper (.Params.label | default (i18n "model_label")) }}{{ with .Params.updated }} · {{ upper . }}{{ end }}</span></div>
 <h1 class="titulo-pagina">{{ .Title }}</h1>
 {{ with .Description }}<p class="pub-ref" style="font-size: 17px">{{ . }}</p>{{ end }}
 {{ with .Params.notice }}<p class="model-notice">{{ . }}</p>{{ end }}
