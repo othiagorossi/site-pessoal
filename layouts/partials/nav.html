@@ -5,6 +5,15 @@
 {{ range slice "pesquisa" "publicacoes" "plataforma" "escrita" "ensino" "trajetoria" }}
 <a href="{{ $base }}#{{ . }}" class="navlink">{{ i18n . }}</a>
 {{ end }}
+{{- /* Menu "Modelos": lista sozinho as páginas de content/modelos/, então um modelo novo entra sem mexer aqui. */}}
+{{ with site.GetPage "/modelos" }}{{ with .Pages }}
+<details class="menu-modelos">
+<summary class="navlink">{{ i18n "modelos" }} <span aria-hidden="true">▾</span></summary>
+<ul class="menu-modelos-lista">
+{{ range . }}<li><a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $.RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a></li>
+{{ end }}</ul>
+</details>
+{{ end }}{{ end }}
 </div>
 {{ partial "idiomas.html" . }}
 </nav>
