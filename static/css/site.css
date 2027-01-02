@@ -150,3 +150,14 @@ a.etiqueta:hover{background:rgba(31,78,121,.08);color:var(--cota)}
 @media (max-width:760px){.model-frame{height:1400px}}
 /* Link to the model page in the platform card */
 .bloco-escuro .link-claro{color:var(--verde-claro);margin-top:4px}.bloco-escuro .link-claro:hover{color:#fff}
+/* Menu "Modelos" no topo (layouts/partials/nav.html) */
+.menu-modelos{position:relative}
+.menu-modelos summary{list-style:none;cursor:pointer;display:inline-block}
+.menu-modelos summary::-webkit-details-marker{display:none}
+.menu-modelos summary:focus-visible{outline:2px solid var(--verde-claro);outline-offset:2px}
+.menu-modelos[open] summary{color:#fff;border-bottom-color:var(--verde-claro)}
+.menu-modelos-lista{position:absolute;top:100%;left:0;z-index:20;margin:6px 0 0;padding:8px 0;list-style:none;min-width:260px;max-width:min(360px,calc(100vw - 40px));background:var(--prancheta);border:1px solid rgba(214,226,238,.35);box-shadow:0 8px 24px rgba(0,0,0,.35);font-family:var(--mono);font-size:13px;letter-spacing:.02em}
+.menu-modelos-lista a{display:block;padding:10px 16px;color:#D6E2EE;text-decoration:none;line-height:1.4}
+.menu-modelos-lista a:hover,.menu-modelos-lista a:focus-visible{color:#fff;background:rgba(159,211,168,.12)}
+.menu-modelos-lista a[aria-current="page"]{color:var(--verde-claro)}
+.topo:has(.menu-modelos[open]){overflow:visible;z-index:10}
