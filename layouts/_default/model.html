@@ -1,0 +1,32 @@
+{{ define "main" }}
+{{/* Page for a NetLogo model that runs inside the page through NetLogo Web.
+     Front matter: netlogo (URL of the .nlogox file), repository, doi, notice, updated. */}}
+{{ partial "topo-interno.html" . }}
+<main id="conteudo" class="paper">
+<div class="corpo pagina">
+<article class="secao">
+<a href="{{ site.Home.RelPermalink }}" class="voltar">{{ i18n "voltar_inicio" }}</a>
+<div class="pub-meta"><span>{{ upper (i18n "model_label") }}{{ with .Params.updated }} · {{ upper . }}{{ end }}</span></div>
+<h1 class="titulo-pagina">{{ .Title }}</h1>
+{{ with .Description }}<p class="pub-ref" style="font-size: 17px">{{ . }}</p>{{ end }}
+{{ with .Params.notice }}<p class="model-notice">{{ . }}</p>{{ end }}
+</article>
+</div>
+{{ with .Params.netlogo }}
+{{ $nlw := printf "https://www.netlogoweb.org/web?url=%s" (. | urlquery) }}
+<div class="model-frame-outer">
+<iframe class="model-frame" src="{{ $nlw }}" title="{{ $.Title }}" loading="lazy" allow="fullscreen"></iframe>
+<div class="pub-links model-links">
+<a href="{{ $nlw }}" class="link-mono" target="_blank" rel="noopener noreferrer">{{ i18n "model_open" }}</a>
+{{ with $.Params.repository }}<a href="{{ . }}" class="link-mono" target="_blank" rel="noopener noreferrer">{{ i18n "model_code" }}</a>{{ end }}
+{{ with $.Params.doi }}<a href="https://doi.org/{{ . }}" class="link-mono" target="_blank" rel="noopener noreferrer">DOI {{ . }} ↗</a>{{ end }}
+</div>
+</div>
+{{ end }}
+<div class="corpo pagina" style="padding-top: 48px">
+<article class="secao">
+<div class="corpo-texto">{{ .Content }}</div>
+</article>
+</div>
+</main>
+{{ end }}
