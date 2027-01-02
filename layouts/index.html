@@ -83,6 +83,7 @@
 <h3>{{ $d.plataforma.titulo }}</h3>
 <p>{{ $d.plataforma.texto }}</p>
 <a href="{{ $l.stochastica }}" class="botao cta" target="_blank" rel="noopener noreferrer">{{ $d.plataforma.botao }} <span aria-hidden="true">↗</span></a>
+{{ with site.GetPage "/modelos/dengue-realtime-br" }}<a href="{{ .RelPermalink }}" class="link-mono link-claro">{{ $d.plataforma.model_link }}</a>{{ end }}
 </div>
 </section>
 <section id="escrita" class="secao">
