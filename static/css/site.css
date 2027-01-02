@@ -149,4 +149,4 @@ a.etiqueta:hover{background:rgba(31,78,121,.08);color:var(--cota)}
 .corpo-texto th,.corpo-texto td{border-bottom:1px solid rgba(31,78,121,.2);padding:6px 10px;text-align:left}
 @media (max-width:760px){.model-frame{height:1400px}}
 /* Link to the model page in the platform card */
-.bloco-escuro .link-claro{color:var(--verde-claro);margin-top:4px}.bloco-escuro .link-claro:hover{color:#fff}
+.bloco-escuro .botao-modelo{color:var(--verde-claro);border-color:var(--verde-claro);margin-top:0;padding:10px 20px;line-height:1.35}.bloco-escuro .botao-modelo:hover{color:#fff;border-color:#fff}
